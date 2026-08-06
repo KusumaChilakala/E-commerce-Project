@@ -1,0 +1,29 @@
+.container {
+  min-height: 80vh;
+  padding: 20px;
+}
+
+.navbar {
+  background: #232f3e;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 40px;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+}
+
+.navbar a:hover {
+  color: orange;
+}
+
+.footer {
+  background: #232f3e;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
