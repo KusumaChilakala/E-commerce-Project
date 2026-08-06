@@ -1,0 +1,13 @@
+# IntelliJ
+.idea/
+**/.idea/
+
+# Java
+target/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
